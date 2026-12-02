@@ -155,8 +155,8 @@ Se un file con lo stesso nome c'era già, GitHub lo sostituisce: è il comportam
 ### 4. Il verso opposto: GitHub → Claude
 
 1. Nel Progetto: riquadro **Contesto** › **+** › **GitHub**. La prima volta GitHub chiede di autorizzare Claude: l'utente entra e autorizza (solo lui), dando accesso al repository privato.
-2. Nella finestra «Aggiungi contenuti da GitHub»: **Seleziona un repository** (o incolla l'indirizzo), poi spunta i file `.md` e **Aggiungi**. Se il repository non compare nell'elenco, il connettore è collegato a un altro account GitHub: l'utente lo scollega da Impostazioni › Connettori › GitHub e lo ricollega con l'account giusto.
-3. Quando un file cambia su GitHub (anche modificato da un'altra persona o da un altro strumento), nel Contesto del Progetto si apre il repository e si clicca **⋮ › Sincronizza ora** accanto al repository.
+2. Nella finestra «Aggiungi contenuti da GitHub»: **Seleziona un repository** (o incolla l'indirizzo), poi spunta i file `.md` (o il repository intero, che li prende tutti) e **Aggiungi file**. Il repository compare nel Contesto come una tessera con l'etichetta GITHUB. Se il repository non compare nell'elenco, il connettore è collegato a un altro account GitHub: l'utente lo scollega da Impostazioni › Connettori › GitHub e lo ricollega con l'account giusto.
+3. Quando un file cambia su GitHub (anche modificato da un'altra persona o da un altro strumento), nel Contesto del Progetto si clicca l'icona **Sincronizza ora** (due frecce in cerchio) sulla tessera del repository.
 4. Poi in una chat del Progetto: «Confronta istruzioni-generali.md del repository con le istruzioni attuali e dimmi che cosa è cambiato». Mostra il testo da incollare nelle impostazioni.
 
 ### 5. Accendi il promemoria
@@ -247,12 +247,12 @@ L'utente non è un tecnico: frasi brevi, un passo alla volta. Prima di ogni azio
 
 ## Parte Free · conversazione sul web
 
-1. **Ultima lettura da GitHub.** Se nel Progetto c'è il repository fra il Contesto, chiedi all'utente di cliccare, nel Contesto del Progetto, **⋮ › Sincronizza ora** accanto al repository, e poi confronta i file con le istruzioni attuali: se qualcosa è cambiato su GitHub, mostra il testo da incollare nelle impostazioni.
+1. **Ultima lettura da GitHub.** Se nel Progetto c'è il repository fra il Contesto, chiedi all'utente di cliccare, nel Contesto del Progetto, l'icona **Sincronizza ora** (due frecce in cerchio) sulla tessera del repository, e poi confronta i file con le istruzioni attuali: se qualcosa è cambiato su GitHub, mostra il testo da incollare nelle impostazioni.
 2. **Ultimi file per GitHub.** Chiedi se istruzioni generali, memoria o istruzioni di progetto sono cambiate; per quelle cambiate crea i **file scaricabili** aggiornati (stessi nomi: `istruzioni-generali.md`, `memoria.md`, `istruzioni-progetto-<nome>.md`, con in testa `*Copiato da Claude il <data e ora>.*`). Crea sempre `STATO-SINCRONIA.md` con «Stato: **ferma**», data e ora, e la riga nello storico «<data e ora> · fermata».
 3. **Caricamento.** Guida l'utente: scarica i file › apre il repository su github.com › **Add file › Upload files** › trascina › **Commit changes**.
 4. **Togli il promemoria.** Ricorda all'utente di togliere dalle **istruzioni del Progetto** la riga «Sincronia GitHub attiva: …».
 5. **Se vuole staccare del tutto** (solo se lo chiede):
-   - nel Progetto, riquadro Contesto: rimuovere il repository GitHub (**⋮ › Rimuovi dal progetto**);
+   - nel Progetto, riquadro Contesto: rimuovere il repository GitHub (la **✕** in alto a destra sulla tessera del repository);
    - per togliere a Claude l'accesso a GitHub: Impostazioni › **Connettori** › GitHub › Disconnetti; e su github.com › Settings › Applications si può revocare l'app di Claude.
    Queste azioni le fa l'utente: tu spieghi dove.
 6. **Chiudi.** Tre righe: la sincronia è ferma, su GitHub c'è l'ultima copia, niente è stato cancellato.

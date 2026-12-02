@@ -26,7 +26,7 @@ Le skill caricate così valgono anche nella **scheda Code** dell'app desktop (ap
 
 - «**Avvia la sincronia con GitHub**»: la prima volta Claude ti chiede l'indirizzo del tuo repository privato e i testi da copiare (istruzioni, memoria, istruzioni di progetto).
   - **Scheda Code:** fa tutto con git nella cartella di lavoro. La prima volta l'accesso a GitHub lo fai tu (finestra del browser su Windows; sul Mac un codice di accesso che incolli nel Terminale, mai nella chat).
-  - **Web / Free:** Claude prepara i file, tu li carichi su GitHub con **Add file › Upload files**; nel verso opposto Claude li legge dal Progetto (Contesto › **+** › **GitHub**, poi **⋮ › Sincronizza ora** quando cambiano).
+  - **Web / Free:** Claude prepara i file, tu li carichi su GitHub con **Add file › Upload files**; nel verso opposto Claude li legge dal Progetto (Contesto › **+** › **GitHub**, poi l'icona **Sincronizza ora** sulla tessera del repository quando cambiano).
 - «**Ferma la sincronia con GitHub**»: ultima copia e stop.
 
 Su GitHub vanno **solo i testi delle istruzioni**: mai documenti di lavoro, dati di clienti, password o codici.
