@@ -148,8 +148,8 @@ Se un file con lo stesso nome c'era già, GitHub lo sostituisce: è il comportam
 
 ### 4. Il verso opposto: GitHub → Claude
 
-1. Nel Progetto: riquadro **Contesto** › **Aggiungi** › **GitHub**. La prima volta GitHub chiede di autorizzare Claude: l'utente entra e autorizza (solo lui).
-2. Sceglie il repository e i file `.md`, poi **Aggiungi**.
+1. Nel Progetto: riquadro **Contesto** › **+** › **GitHub**. La prima volta GitHub chiede di autorizzare Claude: l'utente entra e autorizza (solo lui), dando accesso al repository privato.
+2. Nella finestra «Aggiungi contenuti da GitHub»: **Seleziona un repository** (o incolla l'indirizzo), poi spunta i file `.md` e **Aggiungi**. Se il repository non compare nell'elenco, il connettore è collegato a un altro account GitHub: l'utente lo scollega da Impostazioni › Connettori › GitHub e lo ricollega con l'account giusto.
 3. Quando un file cambia su GitHub (anche modificato da un'altra persona o da un altro strumento), nel Contesto del Progetto si apre il repository e si clicca **⋮ › Sincronizza ora** accanto al repository.
 4. Poi in una chat del Progetto: «Confronta istruzioni-generali.md del repository con le istruzioni attuali e dimmi che cosa è cambiato». Mostra il testo da incollare nelle impostazioni.
 
