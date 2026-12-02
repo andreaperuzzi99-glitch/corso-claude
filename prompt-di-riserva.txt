@@ -1,7 +1,7 @@
 PROMPT DI RISERVA LUNGO · corso «Claude AI in azienda»
 Copia tutto quello che c'è sotto la riga di trattini e incollalo in una chat nuova di Claude.
 ------------------------------------------------------------
-Crea due skill a partire dai due testi qui sotto, ricopiandoli parola per parola senza cambiare niente. Per ognuna crea una cartella col nome della skill (avvia-sincronia-github e ferma-sincronia-github) e dentro il file SKILL.md con il testo corrispondente. Poi dammi le due skill pronte da salvare o da caricare in Personalizzazione › Skills.
+Crea due skill a partire dai due testi qui sotto, ricopiandoli parola per parola senza cambiare niente. Per ognuna crea una cartella col nome della skill (avvia-sincronia-github e ferma-sincronia-github) e dentro il file SKILL.md con il testo corrispondente. Poi dammi le due skill pronte da salvare o da caricare da Plugin › Aggiungi › Carica plugin.
 
 ===== INIZIO avvia-sincronia-github/SKILL.md =====
 ---
@@ -154,8 +154,8 @@ Se un file con lo stesso nome c'era già, GitHub lo sostituisce: è il comportam
 
 ### 4. Il verso opposto: GitHub → Claude
 
-1. Nel Progetto: riquadro **Contesto** › **Aggiungi** › **GitHub**. La prima volta GitHub chiede di autorizzare Claude: l'utente entra e autorizza (solo lui).
-2. Sceglie il repository e i file `.md`, poi **Aggiungi**.
+1. Nel Progetto: riquadro **Contesto** › **+** › **GitHub**. La prima volta GitHub chiede di autorizzare Claude: l'utente entra e autorizza (solo lui), dando accesso al repository privato.
+2. Nella finestra «Aggiungi contenuti da GitHub»: **Seleziona un repository** (o incolla l'indirizzo), poi spunta i file `.md` e **Aggiungi**. Se il repository non compare nell'elenco, il connettore è collegato a un altro account GitHub: l'utente lo scollega da Impostazioni › Connettori › GitHub e lo ricollega con l'account giusto.
 3. Quando un file cambia su GitHub (anche modificato da un'altra persona o da un altro strumento), nel Contesto del Progetto si apre il repository e si clicca **⋮ › Sincronizza ora** accanto al repository.
 4. Poi in una chat del Progetto: «Confronta istruzioni-generali.md del repository con le istruzioni attuali e dimmi che cosa è cambiato». Mostra il testo da incollare nelle impostazioni.
 
