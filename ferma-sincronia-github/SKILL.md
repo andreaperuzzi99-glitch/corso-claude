@@ -47,12 +47,12 @@ L'utente non è un tecnico: frasi brevi, un passo alla volta. Prima di ogni azio
 
 ## Parte Free · conversazione sul web
 
-1. **Ultima lettura da GitHub.** Se nel Progetto c'è il repository fra il Contesto, chiedi all'utente di cliccare, nel Contesto del Progetto, **⋮ › Sincronizza ora** accanto al repository, e poi confronta i file con le istruzioni attuali: se qualcosa è cambiato su GitHub, mostra il testo da incollare nelle impostazioni.
+1. **Ultima lettura da GitHub.** Se nel Progetto c'è il repository fra il Contesto, chiedi all'utente di cliccare, nel Contesto del Progetto, l'icona **Sincronizza ora** (due frecce in cerchio) sulla tessera del repository, e poi confronta i file con le istruzioni attuali: se qualcosa è cambiato su GitHub, mostra il testo da incollare nelle impostazioni.
 2. **Ultimi file per GitHub.** Chiedi se istruzioni generali, memoria o istruzioni di progetto sono cambiate; per quelle cambiate crea i **file scaricabili** aggiornati (stessi nomi: `istruzioni-generali.md`, `memoria.md`, `istruzioni-progetto-<nome>.md`, con in testa `*Copiato da Claude il <data e ora>.*`). Crea sempre `STATO-SINCRONIA.md` con «Stato: **ferma**», data e ora, e la riga nello storico «<data e ora> · fermata».
 3. **Caricamento.** Guida l'utente: scarica i file › apre il repository su github.com › **Add file › Upload files** › trascina › **Commit changes**.
 4. **Togli il promemoria.** Ricorda all'utente di togliere dalle **istruzioni del Progetto** la riga «Sincronia GitHub attiva: …».
 5. **Se vuole staccare del tutto** (solo se lo chiede):
-   - nel Progetto, riquadro Contesto: rimuovere il repository GitHub (**⋮ › Rimuovi dal progetto**);
+   - nel Progetto, riquadro Contesto: rimuovere il repository GitHub (la **✕** in alto a destra sulla tessera del repository);
    - per togliere a Claude l'accesso a GitHub: Impostazioni › **Connettori** › GitHub › Disconnetti; e su github.com › Settings › Applications si può revocare l'app di Claude.
    Queste azioni le fa l'utente: tu spieghi dove.
 6. **Chiudi.** Tre righe: la sincronia è ferma, su GitHub c'è l'ultima copia, niente è stato cancellato.
